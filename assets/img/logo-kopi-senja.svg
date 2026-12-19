@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Kopi Senja">
+  <circle cx="32" cy="22" r="13" fill="#F5A623"/>
+  <path d="M10 33h44v3c0 11-8 19-22 19S10 47 10 36z" fill="#F7EDE0"/>
+  <path d="M54 37h3a6 6 0 0 1 0 12h-5" fill="none" stroke="#F7EDE0" stroke-width="4" stroke-linecap="round"/>
+  <path d="M6 59h52" stroke="#F5A623" stroke-width="3" stroke-linecap="round"/>
+</svg>

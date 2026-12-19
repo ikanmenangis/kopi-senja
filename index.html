@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta name="description" content="Kopi Senja: menu, harga, jam buka, lokasi, pemesanan acara, pemesanan online, dan sewa stall kopi pernikahan dalam satu halaman." />
+    <meta name="author" content="Kopi Senja" />
+    <title>Kopi Senja | Kedai Kopi</title>
+    <!-- Favicon-->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <!-- Font Awesome icons (free version)-->
+    <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+    <!-- Google fonts: Fraunces (judul) dan Figtree (isi)-->
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&family=Fraunces:opsz,wght@9..144,500..800&display=swap" rel="stylesheet" />
+    <!-- Core theme CSS (includes Bootstrap)-->
+    <link href="css/styles.css" rel="stylesheet" />
+    <!-- CSS khusus Kopi Senja-->
+    <link href="css/kopi-senja.css" rel="stylesheet" />
+  </head>
+  <body id="page-top">
+    <!-- Navbar: logo di kiri, Home, Layanan (dropdown), Daftar Menu -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand" href="#page-top" aria-label="Kopi Senja, kembali ke atas">
+          <img src="assets/img/logo-kopi-senja.svg" alt="" width="34" height="34" />
+          <span>Kopi Senja</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Buka menu navigasi">
+          Menu
+          <i class="fas fa-bars ms-1"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+          <ul class="navbar-nav ms-auto py-4 py-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#page-top">Home</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#layanan" id="layananDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">Layanan</a>
+              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="layananDropdown">
+                <li><a class="dropdown-item" href="#pemesanan-acara">Pemesanan Acara</a></li>
+                <li><a class="dropdown-item" href="#pemesanan-online">Pemesanan Online</a></li>
+                <li><a class="dropdown-item" href="#sewa-stall">Sewa Stall Pernikahan</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#daftar-menu">Daftar Menu</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Jumbotron / masthead -->
+    <header class="masthead" id="home">
+      <div class="container">
+        <h1 class="masthead-heading">Selamat Datang di Kopi Senja</h1>
+        <p class="masthead-subheading">Menu, harga, jam buka, dan lokasi ada di satu halaman. Acara dan pesanan online bisa dipesan langsung dari sini.</p>
+        <a class="btn btn-primary btn-xl" href="#daftar-menu">Lihat Menu</a>
+      </div>
+    </header>
+    <!-- Tentang Kami -->
+    <section class="page-section section-linen" id="tentang-kami">
+      <div class="container">
+        <div class="row g-5 align-items-stretch">
+          <div class="col-lg-6">
+            <h2 class="section-heading">Tentang Kami</h2>
+            <p class="section-lead">Kopi Senja adalah kedai kopi dengan satu gerai. Kamu bisa menikmati kopi di tempat atau membawanya pulang.</p>
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="info-tile">
+                  <i class="fas fa-mug-hot" aria-hidden="true"></i>
+                  <h3>Dine-in</h3>
+                  <p>Duduk dan nikmati pesananmu langsung di gerai kami.</p>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="info-tile">
+                  <i class="fas fa-bag-shopping" aria-hidden="true"></i>
+                  <h3>Takeaway</h3>
+                  <p>Pesan, ambil, dan bawa pulang kopimu.</p>
+                </div>
+              </div>
+            </div>
+            <div class="hours-card">
+              <h3><i class="far fa-clock me-2" aria-hidden="true"></i>Jam buka</h3>
+              <dl class="hours-list mb-0">
+                <div>
+                  <dt>Senin sampai Jumat</dt>
+                  <dd>08.00 – 22.00 WIB</dd>
+                </div>
+                <div>
+                  <dt>Sabtu dan Minggu</dt>
+                  <dd>08.00 – 23.00 WIB</dd>
+                </div>
+              </dl>
+            </div>
+            <p class="address-line"><i class="fas fa-location-dot me-2" aria-hidden="true"></i>Jl. Senja Raya No. 12, Yogyakarta</p>
+          </div>
+          <div class="col-lg-6">
+            <div class="map-frame">
+              <iframe title="Lokasi Kopi Senja di Google Maps" src="https://www.google.com/maps?q=Yogyakarta&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layanan: Pemesanan Acara -->
+    <section class="page-section section-white" id="pemesanan-acara">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="section-heading">Pemesanan Acara</h2>
+            <p class="section-lead">Mau catering kopi, sewa tempat, atau stall pernikahan? Isi formulir ini dan kami hubungi lewat WhatsApp.</p>
+            <p class="side-note"><i class="fab fa-whatsapp me-2" aria-hidden="true"></i>Permintaanmu tercatat rapi di satu tempat, jadi tidak ada yang terselip di DM.</p>
+          </div>
+          <div class="col-lg-7">
+            <form class="order-form needs-validation" id="formAcara" data-sheet="Pemesanan Acara" novalidate>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label class="form-label" for="acaraNama">Nama lengkap</label>
+                  <input type="text" class="form-control" id="acaraNama" name="nama_lengkap" autocomplete="name" required />
+                  <div class="invalid-feedback">Tulis nama lengkapmu.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="acaraJenis">Jenis acara</label>
+                  <select class="form-select" id="acaraJenis" name="jenis_acara" required>
+                    <option value="" selected disabled>Pilih jenis acara</option>
+                    <option>Catering Kopi</option>
+                    <option>Sewa Tempat</option>
+                    <option>Stall Pernikahan</option>
+                  </select>
+                  <div class="invalid-feedback">Pilih salah satu jenis acara.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="acaraTanggal">Tanggal acara</label>
+                  <input type="date" class="form-control" id="acaraTanggal" name="tanggal_acara" required />
+                  <div class="invalid-feedback">Pilih tanggal acara.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="acaraTamu">Jumlah tamu</label>
+                  <input type="number" class="form-control" id="acaraTamu" name="jumlah_tamu" min="1" inputmode="numeric" required />
+                  <div class="invalid-feedback">Isi jumlah tamu, minimal 1.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="acaraWa">Nomor WhatsApp</label>
+                  <input type="tel" class="form-control" id="acaraWa" name="nomor_whatsapp" placeholder="08xxxxxxxxxx" inputmode="tel" autocomplete="tel" data-wa-input required />
+                  <div class="invalid-feedback">Gunakan nomor Indonesia, contoh 081234567890.</div>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary btn-xl w-100" type="submit"><span class="btn-label">Kirim pemesanan acara</span></button>
+                  <div class="form-status mt-3" role="status" aria-live="polite"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layanan: Pemesanan Online -->
+    <section class="page-section section-linen" id="pemesanan-online">
+      <div class="container">
+        <div class="row g-5 flex-lg-row-reverse">
+          <div class="col-lg-5">
+            <h2 class="section-heading">Pemesanan Online</h2>
+            <p class="section-lead">Pilih menu, tentukan jumlah, lalu pilih ambil di tempat atau diantar.</p>
+            <p class="side-note"><i class="fas fa-mug-saucer me-2" aria-hidden="true"></i>Belum tahu mau pesan apa? Lihat <a href="#daftar-menu">Daftar Menu</a>, lalu tekan Pesan online pada menu pilihanmu.</p>
+          </div>
+          <div class="col-lg-7">
+            <form class="order-form needs-validation" id="formOnline" data-sheet="Pemesanan Online" novalidate>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label class="form-label" for="onlineNama">Nama lengkap</label>
+                  <input type="text" class="form-control" id="onlineNama" name="nama_lengkap" autocomplete="name" required />
+                  <div class="invalid-feedback">Tulis nama lengkapmu.</div>
+                </div>
+                <div class="col-md-8">
+                  <label class="form-label" for="onlineMenu">Pilihan menu</label>
+                  <select class="form-select" id="onlineMenu" name="pilihan_menu" required>
+                    <option value="" selected disabled>Pilih menu</option>
+                    <optgroup label="Minuman">
+                      <option>Kopi Susu Senja</option>
+                      <option>Americano</option>
+                      <option>Matcha Latte</option>
+                      <option>Café Latte</option>
+                      <option>Cappuccino</option>
+                      <option>Es Kopi Aren</option>
+                      <option>Caramel Macchiato</option>
+                      <option>Es Cokelat</option>
+                      <option>Lemon Tea</option>
+                      <option>Thai Tea</option>
+                    </optgroup>
+                    <optgroup label="Snack">
+                      <option>Kentang Goreng</option>
+                      <option>Pisang Goreng</option>
+                      <option>Roti Bakar Cokelat Keju</option>
+                      <option>Tahu Crispy</option>
+                      <option>Onion Rings</option>
+                    </optgroup>
+                    <optgroup label="Main Course">
+                      <option>Nasi Goreng Senja</option>
+                      <option>Mie Goreng Spesial</option>
+                      <option>Chicken Katsu Rice</option>
+                      <option>Spaghetti Carbonara</option>
+                      <option>Beef Teriyaki Rice Bowl</option>
+                    </optgroup>
+                    <optgroup label="Dessert">
+                      <option>Tiramisu</option>
+                      <option>Brownies Es Krim</option>
+                      <option>Pancake Madu</option>
+                      <option>Cheesecake</option>
+                      <option>Pudding Karamel</option>
+                    </optgroup>
+                  </select>
+                  <div class="invalid-feedback">Pilih satu menu.</div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label" for="onlineJumlah">Jumlah</label>
+                  <input type="number" class="form-control" id="onlineJumlah" name="jumlah" min="1" max="50" value="1" inputmode="numeric" required />
+                  <div class="invalid-feedback">Isi jumlah 1 sampai 50.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="onlineMetode">Metode pengambilan</label>
+                  <select class="form-select" id="onlineMetode" name="metode_pengambilan" required>
+                    <option value="" selected disabled>Pilih metode</option>
+                    <option>Ambil di Tempat</option>
+                    <option>Diantar</option>
+                  </select>
+                  <div class="invalid-feedback">Pilih metode pengambilan.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="onlineWa">Nomor WhatsApp</label>
+                  <input type="tel" class="form-control" id="onlineWa" name="nomor_whatsapp" placeholder="08xxxxxxxxxx" inputmode="tel" autocomplete="tel" data-wa-input required />
+                  <div class="invalid-feedback">Gunakan nomor Indonesia, contoh 081234567890.</div>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-primary btn-xl w-100" type="submit"><span class="btn-label">Kirim pesanan</span></button>
+                  <div class="form-status mt-3" role="status" aria-live="polite"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Layanan: Sewa Stall Pernikahan -->
+    <section class="page-section section-dusk" id="sewa-stall">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-heading">Sewa Stall Pernikahan</h2>
+          <p class="section-lead mx-auto">Pilih paket sesuai jumlah tamu, lalu hubungi kami lewat WhatsApp.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <article class="stall-card">
+              <h3>Senja Mini</h3>
+              <p class="stall-capacity"><i class="fas fa-users me-2" aria-hidden="true"></i>Kapasitas sampai 50 tamu</p>
+              <p class="stall-price">Rp2.500.000</p>
+              <a class="btn btn-outline-light w-100" href="https://wa.me/6281234567890" data-wa data-wa-text="Halo Kopi Senja, saya tertarik dengan paket stall Senja Mini (sampai 50 tamu)."
+                ><i class="fab fa-whatsapp me-2" aria-hidden="true"></i>Hubungi via WhatsApp</a
+              >
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="stall-card">
+              <h3>Senja Klasik</h3>
+              <p class="stall-capacity"><i class="fas fa-users me-2" aria-hidden="true"></i>Kapasitas sampai 100 tamu</p>
+              <p class="stall-price">Rp4.500.000</p>
+              <a class="btn btn-outline-light w-100" href="https://wa.me/6281234567890" data-wa data-wa-text="Halo Kopi Senja, saya tertarik dengan paket stall Senja Klasik (sampai 100 tamu)."
+                ><i class="fab fa-whatsapp me-2" aria-hidden="true"></i>Hubungi via WhatsApp</a
+              >
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="stall-card">
+              <h3>Senja Premium</h3>
+              <p class="stall-capacity"><i class="fas fa-users me-2" aria-hidden="true"></i>Kapasitas sampai 200 tamu</p>
+              <p class="stall-price">Rp7.500.000</p>
+              <a class="btn btn-outline-light w-100" href="https://wa.me/6281234567890" data-wa data-wa-text="Halo Kopi Senja, saya tertarik dengan paket stall Senja Premium (sampai 200 tamu)."
+                ><i class="fab fa-whatsapp me-2" aria-hidden="true"></i>Hubungi via WhatsApp</a
+              >
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Daftar Menu -->
+    <section class="page-section section-linen" id="daftar-menu">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-heading">Daftar Menu</h2>
+          <p class="section-lead mx-auto">25 menu minuman, snack, main course, dan dessert. Semuanya bisa dipesan online.</p>
+        </div>
+        <div class="menu-filters" role="group" aria-label="Filter kategori menu">
+          <button type="button" class="btn menu-filter active" data-filter="semua" aria-pressed="true">Semua</button>
+          <button type="button" class="btn menu-filter" data-filter="minuman" aria-pressed="false">Minuman</button>
+          <button type="button" class="btn menu-filter" data-filter="snack" aria-pressed="false">Snack</button>
+          <button type="button" class="btn menu-filter" data-filter="main-course" aria-pressed="false">Main Course</button>
+          <button type="button" class="btn menu-filter" data-filter="dessert" aria-pressed="false">Dessert</button>
+        </div>
+        <div class="row g-4" id="menuGrid">
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/kopi-susu-senja.jpg" alt="Segelas Kopi Susu Senja dengan lapisan kopi dan susu" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Kopi Susu Senja</h3>
+                  <span class="menu-price">Rp22.000</span>
+                </div>
+                <p>Menu andalan kami. Kopi susu dingin dengan rasa seimbang.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Kopi Susu Senja">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/americano.jpg" alt="Segelas Americano dingin" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Americano</h3>
+                  <span class="menu-price">Rp18.000</span>
+                </div>
+                <p>Espresso dan air. Tegas, bersih, tanpa susu.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Americano">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/matcha-latte.jpg" alt="Segelas Matcha Latte berlapis hijau dan putih" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Matcha Latte</h3>
+                  <span class="menu-price">Rp25.000</span>
+                </div>
+                <p>Matcha dengan susu. Pilihan untuk yang tidak minum kopi.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Matcha Latte">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/cafe-latte.jpg" alt="Secangkir Café Latte dengan gambar hati di atasnya" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Café Latte</h3>
+                  <span class="menu-price">Rp24.000</span>
+                </div>
+                <p>Espresso dengan susu yang lembut. Disajikan panas.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Café Latte">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/cappuccino.jpg" alt="Secangkir Cappuccino dengan busa susu" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Cappuccino</h3>
+                  <span class="menu-price">Rp24.000</span>
+                </div>
+                <p>Espresso dengan busa susu yang tebal. Disajikan panas.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Cappuccino">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/es-kopi-aren.jpg" alt="Segelas Es Kopi Aren dengan lapisan susu dan kopi" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Es Kopi Aren</h3>
+                  <span class="menu-price">Rp23.000</span>
+                </div>
+                <p>Kopi susu dingin dengan manis gula aren.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Es Kopi Aren">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/caramel-macchiato.jpg" alt="Segelas Caramel Macchiato" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Caramel Macchiato</h3>
+                  <span class="menu-price">Rp27.000</span>
+                </div>
+                <p>Espresso, susu, dan saus karamel.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Caramel Macchiato">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/es-cokelat.jpg" alt="Segelas Es Cokelat" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Es Cokelat</h3>
+                  <span class="menu-price">Rp22.000</span>
+                </div>
+                <p>Cokelat dingin dengan susu, manis dan lembut.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Es Cokelat">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/lemon-tea.jpg" alt="Segelas Lemon Tea dengan irisan lemon" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Lemon Tea</h3>
+                  <span class="menu-price">Rp16.000</span>
+                </div>
+                <p>Teh dingin dengan perasan lemon yang segar.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Lemon Tea">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="minuman">
+            <article class="menu-card">
+              <img src="assets/img/menu/thai-tea.jpg" alt="Segelas Thai Tea" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Minuman</span>
+                <div class="menu-title-row">
+                  <h3>Thai Tea</h3>
+                  <span class="menu-price">Rp20.000</span>
+                </div>
+                <p>Teh susu khas Thailand yang manis dan dingin.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Thai Tea">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="snack">
+            <article class="menu-card">
+              <img src="assets/img/menu/kentang-goreng.jpg" alt="Sepiring Kentang Goreng" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Snack</span>
+                <div class="menu-title-row">
+                  <h3>Kentang Goreng</h3>
+                  <span class="menu-price">Rp18.000</span>
+                </div>
+                <p>Kentang goreng renyah, enak untuk teman ngopi.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Kentang Goreng">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="snack">
+            <article class="menu-card">
+              <img src="assets/img/menu/pisang-goreng.jpg" alt="Sepiring Pisang Goreng" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Snack</span>
+                <div class="menu-title-row">
+                  <h3>Pisang Goreng</h3>
+                  <span class="menu-price">Rp16.000</span>
+                </div>
+                <p>Pisang goreng hangat dengan kulit renyah.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Pisang Goreng">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="snack">
+            <article class="menu-card">
+              <img src="assets/img/menu/roti-bakar-cokelat-keju.jpg" alt="Roti Bakar dengan topping cokelat dan keju" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Snack</span>
+                <div class="menu-title-row">
+                  <h3>Roti Bakar Cokelat Keju</h3>
+                  <span class="menu-price">Rp20.000</span>
+                </div>
+                <p>Roti bakar dengan topping cokelat dan keju.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Roti Bakar Cokelat Keju">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="snack">
+            <article class="menu-card">
+              <img src="assets/img/menu/tahu-crispy.jpg" alt="Sepiring Tahu Crispy" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Snack</span>
+                <div class="menu-title-row">
+                  <h3>Tahu Crispy</h3>
+                  <span class="menu-price">Rp15.000</span>
+                </div>
+                <p>Tahu goreng tepung yang gurih dan renyah.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Tahu Crispy">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="snack">
+            <article class="menu-card">
+              <img src="assets/img/menu/onion-rings.jpg" alt="Sepiring Onion Rings" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Snack</span>
+                <div class="menu-title-row">
+                  <h3>Onion Rings</h3>
+                  <span class="menu-price">Rp19.000</span>
+                </div>
+                <p>Bawang bombay goreng tepung yang renyah.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Onion Rings">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="main-course">
+            <article class="menu-card">
+              <img src="assets/img/menu/nasi-goreng-senja.jpg" alt="Sepiring Nasi Goreng Senja dengan telur" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Main Course</span>
+                <div class="menu-title-row">
+                  <h3>Nasi Goreng Senja</h3>
+                  <span class="menu-price">Rp28.000</span>
+                </div>
+                <p>Nasi goreng dengan telur dan pelengkap.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Nasi Goreng Senja">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="main-course">
+            <article class="menu-card">
+              <img src="assets/img/menu/mie-goreng-spesial.jpg" alt="Sepiring Mie Goreng Spesial" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Main Course</span>
+                <div class="menu-title-row">
+                  <h3>Mie Goreng Spesial</h3>
+                  <span class="menu-price">Rp26.000</span>
+                </div>
+                <p>Mie goreng dengan telur dan sayuran.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Mie Goreng Spesial">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="main-course">
+            <article class="menu-card">
+              <img src="assets/img/menu/chicken-katsu-rice.jpg" alt="Chicken Katsu dengan nasi" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Main Course</span>
+                <div class="menu-title-row">
+                  <h3>Chicken Katsu Rice</h3>
+                  <span class="menu-price">Rp32.000</span>
+                </div>
+                <p>Nasi dengan ayam katsu goreng tepung yang renyah.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Chicken Katsu Rice">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="main-course">
+            <article class="menu-card">
+              <img src="assets/img/menu/spaghetti-carbonara.jpg" alt="Sepiring Spaghetti Carbonara" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Main Course</span>
+                <div class="menu-title-row">
+                  <h3>Spaghetti Carbonara</h3>
+                  <span class="menu-price">Rp35.000</span>
+                </div>
+                <p>Spaghetti dengan saus krim dan daging asap.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Spaghetti Carbonara">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="main-course">
+            <article class="menu-card">
+              <img src="assets/img/menu/beef-teriyaki-rice-bowl.jpg" alt="Semangkuk Beef Teriyaki Rice Bowl" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Main Course</span>
+                <div class="menu-title-row">
+                  <h3>Beef Teriyaki Rice Bowl</h3>
+                  <span class="menu-price">Rp38.000</span>
+                </div>
+                <p>Nasi dengan irisan daging sapi saus teriyaki.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Beef Teriyaki Rice Bowl">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="dessert">
+            <article class="menu-card">
+              <img src="assets/img/menu/tiramisu.jpg" alt="Sepotong Tiramisu" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Dessert</span>
+                <div class="menu-title-row">
+                  <h3>Tiramisu</h3>
+                  <span class="menu-price">Rp28.000</span>
+                </div>
+                <p>Dessert berlapis rasa kopi dan krim.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Tiramisu">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="dessert">
+            <article class="menu-card">
+              <img src="assets/img/menu/brownies-es-krim.jpg" alt="Brownies cokelat dengan es krim" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Dessert</span>
+                <div class="menu-title-row">
+                  <h3>Brownies Es Krim</h3>
+                  <span class="menu-price">Rp26.000</span>
+                </div>
+                <p>Brownies cokelat hangat dengan es krim.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Brownies Es Krim">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="dessert">
+            <article class="menu-card">
+              <img src="assets/img/menu/pancake-madu.jpg" alt="Pancake dengan madu" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Dessert</span>
+                <div class="menu-title-row">
+                  <h3>Pancake Madu</h3>
+                  <span class="menu-price">Rp24.000</span>
+                </div>
+                <p>Pancake lembut dengan madu.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Pancake Madu">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="dessert">
+            <article class="menu-card">
+              <img src="assets/img/menu/cheesecake.jpg" alt="Sepotong Cheesecake" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Dessert</span>
+                <div class="menu-title-row">
+                  <h3>Cheesecake</h3>
+                  <span class="menu-price">Rp27.000</span>
+                </div>
+                <p>Kue keju lembut dengan dasar biskuit.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Cheesecake">Pesan online</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-sm-6 col-lg-4" data-kategori="dessert">
+            <article class="menu-card">
+              <img src="assets/img/menu/pudding-karamel.jpg" alt="Pudding dengan saus karamel" loading="lazy" width="800" height="600" />
+              <div class="menu-body">
+                <span class="menu-kategori">Dessert</span>
+                <div class="menu-title-row">
+                  <h3>Pudding Karamel</h3>
+                  <span class="menu-price">Rp18.000</span>
+                </div>
+                <p>Pudding lembut dengan saus karamel.</p>
+                <button class="btn btn-sm btn-menu" type="button" data-menu="Pudding Karamel">Pesan online</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="kontak">
+      <div class="container">
+        <div class="row g-5 pb-4">
+          <div class="col-lg-4">
+            <p class="footer-brand"><img src="assets/img/logo-kopi-senja.svg" alt="" width="34" height="34" /><span>Kopi Senja</span></p>
+            <p class="footer-about">Kedai kopi satu gerai. Dine-in, takeaway, pesanan online, dan layanan acara.</p>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <h2 class="footer-heading">Alamat dan kontak</h2>
+            <ul class="footer-list">
+              <li><i class="fas fa-location-dot" aria-hidden="true"></i><span>Jl. Senja Raya No. 12, Yogyakarta</span></li>
+              <li><i class="fab fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/6281234567890" data-wa>+62 812-3456-7890</a></li>
+              <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:halo@kopisenja.id">halo@kopisenja.id</a></li>
+            </ul>
+          </div>
+          <div class="col-sm-6 col-lg-4">
+            <h2 class="footer-heading">Media sosial</h2>
+            <div class="footer-social">
+              <a class="btn btn-social" href="https://www.instagram.com/kopisenja/" target="_blank" rel="noopener" aria-label="Instagram Kopi Senja"><i class="fab fa-instagram"></i></a>
+              <a class="btn btn-social" href="https://wa.me/6281234567890" data-wa target="_blank" rel="noopener" aria-label="WhatsApp Kopi Senja"><i class="fab fa-whatsapp"></i></a>
+              <a class="btn btn-social" href="https://www.tiktok.com/@kopisenja" target="_blank" rel="noopener" aria-label="TikTok Kopi Senja"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="footer-handle">@kopisenja</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 Kopi Senja</span>
+          <span>Dibuat dengan template <a href="https://startbootstrap.com/theme/agency" target="_blank" rel="noopener">Agency</a> dari Start Bootstrap</span>
+        </div>
+      </div>
+    </footer>
+    <!-- Pengaturan Kopi Senja (nomor WhatsApp dan URL Google Sheets)-->
+    <script src="js/config.js"></script>
+    <!-- Bootstrap core JS-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Core theme JS-->
+    <script src="js/scripts.js"></script>
+    <!-- JS khusus Kopi Senja-->
+    <script src="js/kopi-senja.js"></script>
+  </body>
+</html>
